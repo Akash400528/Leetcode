@@ -9,15 +9,15 @@ class Solution {
 
         for(int i = 0; i < operations.length; i++) {
 
-            int oldVal = operations[i][0];
-            int newVal = operations[i][1];
+            int a = operations[i][0];
+            int b = operations[i][1];
 
-            int index = map.get(oldVal);
+            int k = map.get(a);
 
-            nums[index] = newVal;
+            nums[k] = b;
 
-            map.remove(oldVal);
-            map.put(newVal, index);
+            map.remove(a);
+            map.put(b, k);
         }
 
         return nums;
