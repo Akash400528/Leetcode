@@ -3,26 +3,14 @@ class Solution {
         String a="";
         for(int i=0;i<s.length();i++)
         {
-            if(s.charAt(i)=='0')
+            if(i%2==1)
             {
-               a+=s.charAt(i-1);
-continue;
-            }
-            int p="123456789".indexOf(s.charAt(i));
-            if(p!=-1)
-            {
-
-                int n=p+1;
-                char l=s.charAt(i-1);
-                char k=(char)(l+n);
-                String f=String.valueOf(k);
-                a+=f;
-            }
-            else{
+               int p=Integer.parseInt(String.valueOf(s.charAt(i)));
+               char l=s.charAt(i-1);
+               char o=(char)(l+p);
+               a+=o;
+            }else{
                 a+=s.charAt(i);
             }
         }return a;
-        
-
-    }
-}
+    }}
